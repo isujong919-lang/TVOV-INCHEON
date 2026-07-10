@@ -1,0 +1,6 @@
+{
+  "name": "TVOV INCHEON",
+  "description": "인천 유나이티드 청소년 서포터즈 모임 TVOV 공식 웹사이트",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
